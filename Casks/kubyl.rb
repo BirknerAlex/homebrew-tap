@@ -1,6 +1,6 @@
 cask "kubyl" do
-  version "0.11.0"
-  sha256 "53a66f7a67578c6478471bcfbdd18507ddfc9519205f08cb19198a24d1c1ca46"
+  version "0.12.1"
+  sha256 "dada567fd809cb0caefc53a60bcf864f9e4d6dc2885e13534596fd1f7ed599b0"
 
   url "https://github.com/BirknerAlex/kubyl/releases/download/v#{version}/kubyl-#{version}-macos-universal.dmg"
   name "Kubyl"
