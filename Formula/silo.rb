@@ -10,21 +10,21 @@ class Silo < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/BirknerAlex/silo/releases/download/v0.19.0/silo-v0.19.0-aarch64-apple-darwin.tar.gz"
-      sha256 "7ee53749b6e81c71263d425742eba8b6647943547718339b644006b7a2eace6e"
+      url "https://github.com/BirknerAlex/silo/releases/download/v0.19.1/silo-v0.19.1-aarch64-apple-darwin.tar.gz"
+      sha256 "505152976d40a1c70ab5da92698ca35a0128c3cd98220885566a98ef937df61c"
     else
-      url "https://github.com/BirknerAlex/silo/releases/download/v0.19.0/silo-v0.19.0-x86_64-apple-darwin.tar.gz"
-      sha256 "c9e9110447292934513a191fb3eda4a0e66a2d5448c1a7ebf8866509e56ddeab"
+      url "https://github.com/BirknerAlex/silo/releases/download/v0.19.1/silo-v0.19.1-x86_64-apple-darwin.tar.gz"
+      sha256 "9233096c9b6e60d5aadd1f740bc9a214bcd00b3eff1610c6569e483671ed4ade"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/BirknerAlex/silo/releases/download/v0.19.0/silo-v0.19.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "0fda773b687ed51c269f74410c6e2e862af29f22553477e3a40ea139ed8dc2b4"
+      url "https://github.com/BirknerAlex/silo/releases/download/v0.19.1/silo-v0.19.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "6b73d9113ab7f4278f45e8c5ce5df0fb875db110f1436f9847b9e90c8cb7325c"
     else
-      url "https://github.com/BirknerAlex/silo/releases/download/v0.19.0/silo-v0.19.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "d09df3e9c3ae7f46e1fdf076f29bca621190e08a0f233b22a5a54129b55891a2"
+      url "https://github.com/BirknerAlex/silo/releases/download/v0.19.1/silo-v0.19.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "45bac680d9e1e11923639ec4422634657531afa5670f1578c67daa79ff6a2312"
     end
   end
 
